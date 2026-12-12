@@ -980,12 +980,9 @@ PRODUCT_PACKAGES += \
     CameraCommonPermission-release \
     CameraExtensionPermission-release \
     ImageProcessorPermission-release \
-    ArtFilterCamera-xhdpi-release \
-    CameraCommon \
     CameraPanorama-release \
     SemcCameraUI-xxhdpi-release \
     SomcMovieCreator-release \
-    SoundPhotoCamera-xhdpi-release \
     WfdService \
     CACertService \
     CneApp \

@@ -60,28 +60,6 @@ android_app_import {
 }
 
 android_app_import {
-	name: "ArtFilterCamera-xhdpi-release",
-	owner: "sony",
-	apk: "proprietary/priv-app/ArtFilterCamera-xhdpi-release/ArtFilterCamera-xhdpi-release.apk",
-	certificate: "platform",
-	dex_preopt: {
-		enabled: false,
-	},
-	privileged: true,
-}
-
-android_app_import {
-	name: "CameraCommon",
-	owner: "sony",
-	apk: "proprietary/priv-app/CameraCommon/CameraCommon.apk",
-	certificate: "platform",
-	dex_preopt: {
-		enabled: false,
-	},
-	privileged: true,
-}
-
-android_app_import {
 	name: "CameraPanorama-release",
 	owner: "sony",
 	apk: "proprietary/priv-app/CameraPanorama-release/CameraPanorama-release.apk",
@@ -96,17 +74,6 @@ android_app_import {
 	name: "SomcMovieCreator-release",
 	owner: "sony",
 	apk: "proprietary/priv-app/SomcMovieCreator-release/SomcMovieCreator-release.apk",
-	certificate: "platform",
-	dex_preopt: {
-		enabled: false,
-	},
-	privileged: true,
-}
-
-android_app_import {
-	name: "SoundPhotoCamera-xhdpi-release",
-	owner: "sony",
-	apk: "proprietary/priv-app/SoundPhotoCamera-xhdpi-release/SoundPhotoCamera-xhdpi-release.apk",
 	certificate: "platform",
 	dex_preopt: {
 		enabled: false,
