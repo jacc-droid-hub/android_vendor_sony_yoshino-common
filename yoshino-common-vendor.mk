@@ -278,6 +278,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/yoshino-common/proprietary/vendor/bin/hdcp2p2prov:$(TARGET_COPY_OUT_VENDOR)/bin/hdcp2p2prov \
     vendor/sony/yoshino-common/proprietary/vendor/bin/hvdcp_opti:$(TARGET_COPY_OUT_VENDOR)/bin/hvdcp_opti \
     vendor/sony/yoshino-common/proprietary/vendor/bin/hw/android.hardware.gnss@2.0-service-qti:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.gnss@2.0-service-qti \
+    vendor/sony/yoshino-common/proprietary/vendor/bin/hw/qcrild:$(TARGET_COPY_OUT_VENDOR)/bin/hw/qcrild \
     vendor/sony/yoshino-common/proprietary/vendor/bin/hw/vendor.display.color@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.display.color@1.0-service \
     vendor/sony/yoshino-common/proprietary/vendor/bin/hw/vendor.qti.hardware.qdutils_disp@1.0-service-qti:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.qti.hardware.qdutils_disp@1.0-service-qti \
     vendor/sony/yoshino-common/proprietary/vendor/bin/hw/vendor.qti.hardware.qteeconnector@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.qti.hardware.qteeconnector@1.0-service \
@@ -815,14 +816,18 @@ PRODUCT_COPY_FILES += \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libcneoplookup.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcneoplookup.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libcneqmiutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libcneqmiutils.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libconfigdb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libconfigdb.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libconfigdb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libconfigdb.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libdataitems.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdataitems.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libdiag.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdiag.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libdiag.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libdiag.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libdisp-aba.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdisp-aba.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libdpmqmihal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdpmqmihal.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libdrmfs.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdrmfs.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libdrmtime.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdrmtime.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libdsi_netctrl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdsi_netctrl.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libdsi_netctrl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libdsi_netctrl.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libdsutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libdsutils.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libdsutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libdsutils.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libfastcrc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfastcrc.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libfastcvadsp_stub.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfastcvadsp_stub.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libfastrpc_utf_stub.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libfastrpc_utf_stub.so \
@@ -839,6 +844,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libhdcp2p2prov.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhdcp2p2prov.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libhdr_tm.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libhdr_tm.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libidl.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libidl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libidl.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libizat_client_api.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libizat_client_api.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libizat_core.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libizat_core.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libjnihelper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libjnihelper.so \
@@ -854,41 +860,61 @@ PRODUCT_COPY_FILES += \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/liblowi_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblowi_client.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/liblowi_wifihal.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblowi_wifihal.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/liblqe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/liblqe.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/liblqe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/liblqe.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libmdmdetect.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmdmdetect.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libmdmdetect.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libmdmdetect.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libmdsprpc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmdsprpc.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libminksocket.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libminksocket.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libmm-color-convertor.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmm-color-convertor.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libmm-hdcpmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmm-hdcpmgr.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libmmosal_proprietary.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libmmosal_proprietary.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libnetmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnetmgr.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libnetmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libnetmgr.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libnetmgr_common.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnetmgr_common.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libnetmgr_nr_fusion.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnetmgr_nr_fusion.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libnetmgr_rmnet_ext.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnetmgr_rmnet_ext.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libnlnetmgr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnlnetmgr.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libpdmapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpdmapper.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libpdmapper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libpdmapper.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libpdnotifier.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpdnotifier.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libpdnotifier.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libpdnotifier.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libperipheral_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libperipheral_client.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libperipheral_client.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libperipheral_client.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqcci_legacy.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqcci_legacy.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqcmaputils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqcmaputils.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libqcrilFramework.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libqcrilFramework.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqdi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqdi.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libqdi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libqdi.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqdma_file_agent.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqdma_file_agent.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqdp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqdp.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libqdp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libqdp.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqisl.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqisl.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqmi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqmi.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libqmi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libqmi.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libqmi_cci.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libqmi_cci.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqmi_cci.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqmi_cci.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqmi_client_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqmi_client_helper.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libqmi_client_helper.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libqmi_client_helper.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqmi_client_qmux.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqmi_client_qmux.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libqmi_client_qmux.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libqmi_client_qmux.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqmi_common_so.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqmi_common_so.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libqmi_common_so.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libqmi_common_so.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqmi_csi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqmi_csi.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqmi_encdec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqmi_encdec.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libqmi_encdec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libqmi_encdec.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqmiservices.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqmiservices.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libqmiservices.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libqmiservices.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqrtr.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqrtr.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqseed3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqseed3.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libqsocket.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libqsocket.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libril-qc-hal-qmi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libril-qc-hal-qmi.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libril-qc-ltedirectdisc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libril-qc-ltedirectdisc.so \
-    vendor/sony/yoshino-common/proprietary/vendor/lib64/libril-qc-qmi-1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libril-qc-qmi-1.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libril-qc-ltedirectdisc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libril-qc-ltedirectdisc.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libril-qc-radioconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libril-qc-radioconfig.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libril-qc-radioconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libril-qc-radioconfig.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libril-qcril-hook-oem.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libril-qcril-hook-oem.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/librilqmiservices.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librilqmiservices.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/librilqmiservices.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/librilqmiservices.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/librpmb.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librpmb.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/librs_adreno.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librs_adreno.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/librs_adreno_sha1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/librs_adreno_sha1.so \
@@ -902,6 +928,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libsecureui_svcsock.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsecureui_svcsock.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libseemore.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libseemore.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libsettings.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsettings.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libsettings.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libsettings.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libsi.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsi.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libslimclient.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libslimclient.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libspcom.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libspcom.so \
@@ -909,14 +936,20 @@ PRODUCT_COPY_FILES += \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libssd.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libssd.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libsynergy_loc_api.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsynergy_loc_api.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libsystem_health_mon.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsystem_health_mon.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libsystem_health_mon.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libsystem_health_mon.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libtime_genoff.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libtime_genoff.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libtinyxml2_1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinyxml2_1.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libtzdrmgenprov.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtzdrmgenprov.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libvpphvx.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libvpphvx.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libwfdhdcpcp.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwfdhdcpcp.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libwms.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwms.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libwqe.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libwqe.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/libxml.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/libxml.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libxml.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libxml.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/libxtadapter.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libxtadapter.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/qcrild_librilutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/qcrild_librilutils.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/qtibus.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/qtibus.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/qtimutex.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/qtimutex.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.display.color@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.display.color@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.display.color@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.display.color@1.1.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.display.postproc@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.display.postproc@1.0.so \
@@ -945,20 +978,42 @@ PRODUCT_COPY_FILES += \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.qdutils_disp@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.qteeconnector@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.qteeconnector@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.am@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.am@1.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.am@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.am@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.atcmdfwd@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.atcmdfwd@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.ims@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.ims@1.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.ims@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.ims@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.ims@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.ims@1.1.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.ims@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.ims@1.1.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.ims@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.ims@1.2.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.ims@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.ims@1.2.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.ims@1.3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.ims@1.3.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.ims@1.3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.ims@1.3.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.ims@1.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.ims@1.4.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.ims@1.4.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.ims@1.4.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.ims@1.5.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.ims@1.5.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.ims@1.6.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.ims@1.6.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.internal.deviceinfo@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.internal.deviceinfo@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.lpa@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.lpa@1.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.lpa@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.lpa@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.qcrilhook@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.qcrilhook@1.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.qcrilhook@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.qcrilhook@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.qtiradio@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.qtiradio@1.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.qtiradio@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.qtiradio@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.qtiradio@2.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.qtiradio@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.qtiradio@2.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.qtiradio@2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.qtiradio@2.1.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.qtiradio@2.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.qtiradio@2.2.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.qtiradio@2.3.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.qtiradio@2.3.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.uim@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.uim@1.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.uim@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.uim@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.uim@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.uim@1.1.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.uim@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.uim@1.1.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.uim@1.2.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.uim@1.2.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.uim_remote_client@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.uim_remote_client@1.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.uim_remote_client@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.uim_remote_client@1.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.uim_remote_client@1.1.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.uim_remote_client@1.1.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.radio.uim_remote_server@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.radio.uim_remote_server@1.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.qti.hardware.radio.uim_remote_server@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.qti.hardware.radio.uim_remote_server@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.hardware.tui_comm@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.tui_comm@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.ims.callinfo@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.ims.callinfo@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.ims.rcsconfig@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.ims.rcsconfig@1.0.so \
@@ -968,6 +1023,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.qti.latency@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.latency@2.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.semc.hardware.light@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.semc.hardware.light@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.somc.hardware.miscta@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.somc.hardware.miscta@1.0.so \
+    vendor/sony/yoshino-common/proprietary/vendor/lib64/nileril/vendor.somc.hardware.radio@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/nileril/vendor.somc.hardware.radio@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/lib64/vendor.somc.hardware.security.secd@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.somc.hardware.security.secd@1.0.so \
     vendor/sony/yoshino-common/proprietary/vendor/radio/qcril_database/qcril.db:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/qcril.db \
     vendor/sony/yoshino-common/proprietary/vendor/radio/qcril_database/upgrade/upgrade/0_initial.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/upgrade/0_initial.sql \
